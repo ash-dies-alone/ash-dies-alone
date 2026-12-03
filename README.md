@@ -27,3 +27,5 @@ ${\textsf{\color{#D9DB03}check straw (later) for way more info and s-ata}}$
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ojtnffpro77mk4hkdhmadyp6ba&cover_image=true&theme=natemoo-re&show_offline=true&background_color=8f834c&interchange=false&profanity=false&bar_color=EF1200&bar_color_cover=false">
   </a>
 </p>
+
+[<img width="200" src="https://github.com/user-attachments/assets/343b3abd-bc0f-41f2-a59f-d93b3aae3f2b" />](https://aoshi.atabook.org)
